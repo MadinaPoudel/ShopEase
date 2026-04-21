@@ -1,0 +1,77 @@
+{ status: 401, message: 'Invalid or expired token' }
+{ message: 'Invalid image file', name: 'Error', http_code: 400 }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+SyntaxError: Expected property name or '}' in JSON at position 1
+    at JSON.parse (<anonymous>)
+    at parse (E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\body-parser\lib\types\json.js:92:19)
+    at E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\raw-body\index.js:238:16)
+    at done (E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  expose: true,
+  statusCode: 400,
+  status: 400,
+  body: '{amount:100}',
+  type: 'entity.parse.failed'
+}
+SyntaxError: Expected property name or '}' in JSON at position 1
+    at JSON.parse (<anonymous>)
+    at parse (E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\body-parser\lib\types\json.js:92:19)
+    at E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\raw-body\index.js:238:16)
+    at done (E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (E:\Fyp\1st\Log book 1\madina\fyp\server\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  expose: true,
+  statusCode: 400,
+  status: 400,
+  body: '{amount:100,purchase_order_id:ord123,purchase_order_name:Test,return_url:http://localhost:5173/khalti/result,website_url:http://localhost:5173}',
+  type: 'entity.parse.failed'
+}
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
+{ status: 401, message: 'Refresh required' }
